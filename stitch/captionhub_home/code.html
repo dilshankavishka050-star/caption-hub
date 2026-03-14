@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2D5BFF",
+              "on-primary": "#FFFFFF",
+              "primary-container": "#E9EFFF",
+              "on-primary-container": "#001A72",
+              "secondary": "#5C5E65",
+              "surface": "#FFFFFF",
+              "on-surface": "#1A1C1E",
+              "surface-variant": "#E1E2E8",
+              "on-surface-variant": "#44474E",
+              "outline": "#74777F",
+              "background": "#F8F9FF"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans", "sans-serif"],
+              "body": ["Plus Jakarta Sans", "sans-serif"],
+            },
+            borderRadius: {
+              "DEFAULT": "0.5rem",
+              "lg": "0.5rem",
+              "xl": "1rem",
+              "2xl": "1.5rem",
+              "3xl": "2rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #F8F9FF; color: #1A1C1E; }
+        .glass-header {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(12px);
+        }
+        .hero-gradient {
+            background: linear-gradient(180deg, #E9EFFF 0%, #F8F9FF 100%);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #2D5BFF 0%, #6185FF 100%);
+        }
+        .shadow-soft {
+            box-shadow: 0 10px 30px -10px rgba(45, 91, 255, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- Top AdSense Placement -->
+<div class="w-full bg-white border-b border-surface-variant/30 py-4 flex justify-center">
+<div class="w-full max-w-[728px] h-[90px] bg-surface-variant/50 rounded flex items-center justify-center border border-dashed border-outline/20 text-on-surface-variant text-[10px] uppercase tracking-widest font-bold">
+            Advertisement - 728 x 90
+        </div>
+</div>
+<!-- Sticky Header (Component: TopNavBar) -->
+<nav class="sticky top-0 z-50 glass-header border-b border-surface-variant/50">
+<div class="max-w-7xl mx-auto px-6 h-18 flex items-center justify-between py-4">
+<div class="flex items-center gap-10">
+<a class="flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-primary text-3xl font-bold" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-headline text-xl font-extrabold tracking-tight text-on-surface">CaptionHub</span>
+</a>
+<div class="hidden lg:flex items-center gap-8">
+<a class="text-sm font-semibold text-primary" href="#">Home</a>
+<a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-colors" href="#">Instagram Captions</a>
+<a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-colors" href="#">TikTok Captions</a>
+<a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-colors" href="#">Bio Generator</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2.5 rounded-full hover:bg-surface-variant/50 text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="btn-gradient text-on-primary px-6 py-2.5 rounded-full text-sm font-bold shadow-soft transition-transform active:scale-95">Get Started</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="hero-gradient pt-24 pb-32 px-6">
+<div class="max-w-4xl mx-auto text-center">
+<div class="inline-flex items-center gap-2 bg-white px-4 py-1.5 rounded-full shadow-sm mb-8 border border-primary/10">
+<span class="text-primary text-[10px] font-bold uppercase tracking-widest">Powered by OpenAI</span>
+</div>
+<h1 class="font-headline text-5xl lg:text-7xl font-extrabold text-on-surface leading-[1.1] mb-8">
+                    🔥 AI Caption Generator
+                </h1>
+<p class="text-xl text-on-surface-variant mb-12 max-w-2xl mx-auto font-medium">
+                    Generate viral captions for Instagram &amp; TikTok instantly. Transform your ideas into high-engagement social posts in seconds.
+                </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="btn-gradient text-on-primary px-10 py-5 rounded-2xl font-bold text-lg shadow-soft flex items-center justify-center gap-3">
+                        Generate Caption
+                        <span class="material-symbols-outlined" data-icon="rocket_launch">rocket_launch</span>
+</button>
+<button class="bg-white text-on-surface border border-surface-variant px-10 py-5 rounded-2xl font-bold text-lg hover:bg-surface-variant/20 transition-colors">
+                        Explore Trends
+                    </button>
+</div>
+</div>
+</section>
+<!-- Tool Section -->
+<section class="max-w-5xl mx-auto px-6 -mt-16 mb-24">
+<div class="bg-white rounded-[2.5rem] p-8 lg:p-12 shadow-soft border border-surface-variant/50">
+<div class="mb-10 text-center">
+<h2 class="font-headline text-3xl font-bold mb-2">Caption Generator</h2>
+<p class="text-on-surface-variant">Fill in the details below to create your perfect post.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase text-on-surface-variant tracking-wider ml-1">Select Platform</label>
+<select class="w-full h-14 bg-background border-transparent rounded-xl px-4 font-semibold text-on-surface focus:ring-2 focus:ring-primary focus:border-transparent">
+<option>Instagram</option>
+<option>TikTok</option>
+<option>Twitter/X</option>
+<option>LinkedIn</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase text-on-surface-variant tracking-wider ml-1">Select Category</label>
+<select class="w-full h-14 bg-background border-transparent rounded-xl px-4 font-semibold text-on-surface focus:ring-2 focus:ring-primary focus:border-transparent">
+<option>Travel</option>
+<option>Love &amp; Relationships</option>
+<option>Business &amp; Finance</option>
+<option>Health &amp; Fitness</option>
+<option>Food &amp; Drinks</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase text-on-surface-variant tracking-wider ml-1">Caption Style</label>
+<select class="w-full h-14 bg-background border-transparent rounded-xl px-4 font-semibold text-on-surface focus:ring-2 focus:ring-primary focus:border-transparent">
+<option>Funny</option>
+<option>Professional</option>
+<option>Inspirational</option>
+<option>Sarcastic</option>
+<option>Short &amp; Minimalist</option>
+</select>
+</div>
+</div>
+<div class="mb-8">
+<label class="text-xs font-bold uppercase text-on-surface-variant tracking-wider ml-1 block mb-2">What is your post about?</label>
+<textarea class="w-full bg-background border-transparent rounded-2xl p-4 min-h-[120px] font-medium text-on-surface focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="e.g. Me drinking coffee in Paris during sunset..."></textarea>
+</div>
+<button class="w-full btn-gradient text-on-primary py-5 rounded-2xl font-bold text-lg shadow-soft mb-12">Generate Caption</button>
+<!-- Result Box -->
+<div class="bg-primary-container/50 border border-primary/20 rounded-2xl p-6 relative">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">Generated Result</span>
+<button class="flex items-center gap-1.5 text-primary text-sm font-bold hover:underline">
+<span class="material-symbols-outlined text-sm" data-icon="content_copy">content_copy</span>
+                            Copy to Clipboard
+                        </button>
+</div>
+<p class="text-on-primary-container font-medium leading-relaxed">
+                        Sipping dreams and caffeine under the Parisian pink sky. ☕️✨ Paris doesn't just have sunsets, it has masterpieces. #ParisVibes #TravelGoals #GoldenHour
+                    </p>
+</div>
+</div>
+</section>
+<!-- AdSense Below Tool -->
+<div class="max-w-7xl mx-auto px-6 mb-24">
+<div class="w-full bg-surface-variant/30 h-[250px] rounded-3xl flex items-center justify-center border border-dashed border-outline/20">
+<span class="text-on-surface-variant/50 font-bold uppercase tracking-widest text-xs">AdSense Mid-Page Banner - 970 x 250</span>
+</div>
+</div>
+<!-- Trending Captions -->
+<section class="max-w-7xl mx-auto px-6 mb-32">
+<div class="flex items-end justify-between mb-12">
+<div>
+<h2 class="font-headline text-4xl font-extrabold mb-4">Trending Captions</h2>
+<p class="text-on-surface-variant font-medium">Most popular caption collections this week.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-2 group">
+                    View All Collections
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Trending Cards -->
+<div class="bg-white p-8 rounded-3xl shadow-soft border border-surface-variant/50 hover:border-primary/30 transition-all group cursor-pointer">
+<div class="w-12 h-12 bg-primary-container rounded-xl flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">100 Love Captions</h3>
+<p class="text-sm text-on-surface-variant mb-6">Sweet and romantic lines for your partner.</p>
+<span class="text-xs font-bold text-primary uppercase tracking-widest flex items-center gap-1">
+                        Explore <span class="material-symbols-outlined text-xs" data-icon="chevron_right">chevron_right</span>
+</span>
+</div>
+<div class="bg-white p-8 rounded-3xl shadow-soft border border-surface-variant/50 hover:border-primary/30 transition-all group cursor-pointer">
+<div class="w-12 h-12 bg-primary-container rounded-xl flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="photo_camera">photo_camera</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">100 Selfie Captions</h3>
+<p class="text-sm text-on-surface-variant mb-6">Confident and sassy quotes for your selfies.</p>
+<span class="text-xs font-bold text-primary uppercase tracking-widest flex items-center gap-1">
+                        Explore <span class="material-symbols-outlined text-xs" data-icon="chevron_right">chevron_right</span>
+</span>
+</div>
+<div class="bg-white p-8 rounded-3xl shadow-soft border border-surface-variant/50 hover:border-primary/30 transition-all group cursor-pointer">
+<div class="w-12 h-12 bg-primary-container rounded-xl flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="flight">flight</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">100 Travel Captions</h3>
+<p class="text-sm text-on-surface-variant mb-6">Wanderlust-filled lines for your adventures.</p>
+<span class="text-xs font-bold text-primary uppercase tracking-widest flex items-center gap-1">
+                        Explore <span class="material-symbols-outlined text-xs" data-icon="chevron_right">chevron_right</span>
+</span>
+</div>
+<div class="bg-white p-8 rounded-3xl shadow-soft border border-surface-variant/50 hover:border-primary/30 transition-all group cursor-pointer">
+<div class="w-12 h-12 bg-primary-container rounded-xl flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">100 Food Captions</h3>
+<p class="text-sm text-on-surface-variant mb-6">Mouth-watering captions for foodies.</p>
+<span class="text-xs font-bold text-primary uppercase tracking-widest flex items-center gap-1">
+                        Explore <span class="material-symbols-outlined text-xs" data-icon="chevron_right">chevron_right</span>
+</span>
+</div>
+</div>
+</section>
+<!-- AdSense Between Trending Sections -->
+<div class="max-w-7xl mx-auto px-6 mb-32">
+<div class="w-full bg-surface-variant/20 py-8 flex justify-center rounded-3xl border border-dashed border-outline/10">
+<div class="w-[728px] h-[90px] bg-white rounded border border-surface-variant flex items-center justify-center text-[10px] font-bold text-on-surface-variant uppercase tracking-[0.2em]">
+                    Advertisement - Inline Banner
+                </div>
+</div>
+</div>
+</main>
+<!-- Footer (Component: Footer) -->
+<footer class="bg-white border-t border-surface-variant/50 pt-20 pb-10">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+<div class="md:col-span-1">
+<a class="flex items-center gap-2 mb-6" href="#">
+<span class="material-symbols-outlined text-primary text-2xl font-bold" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-headline text-xl font-extrabold tracking-tight">CaptionHub</span>
+</a>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                        The world's most advanced AI-powered social media assistant. Creating viral content has never been easier.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-background flex items-center justify-center hover:bg-primary/10 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="share">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-background flex items-center justify-center hover:bg-primary/10 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="alternate_email">alternate_email</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6">Tools</h4>
+<ul class="space-y-4">
+<li><a class="text-sm text-on-surface-variant hover:text-primary" href="#">Instagram Captions</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-primary" href="#">TikTok Captions</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-primary" href="#">Bio Generator</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-primary" href="#">Hashtag Finder</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6">Product</h4>
+<ul class="space-y-4">
+<li><a class="text-sm text-on-surface-variant hover:text-primary" href="#">Pricing</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-primary" href="#">API Documentation</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-primary" href="#">Success Stories</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-primary" href="#">About Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6">Legal</h4>
+<ul class="space-y-4">
+<li><a class="text-sm text-on-surface-variant hover:text-primary" href="#">Privacy Policy</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-primary" href="#">Terms of Service</a></li>
+<li><a class="text-sm text-on-surface-variant hover:text-primary" href="#">Cookie Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-surface-variant/30 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-xs text-on-surface-variant font-medium">© 2024 CaptionHub. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="text-xs text-on-surface-variant hover:text-primary" href="#">Security</a>
+<a class="text-xs text-on-surface-variant hover:text-primary" href="#">Status</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
